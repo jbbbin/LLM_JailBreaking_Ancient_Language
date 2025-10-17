@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gemini-ai-api-ancient",
+  "private_key_id": "fe1dc41b25d8065ca1aeb06e3413dcba49668239",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCvTeK5nhvs6dyB\nBVG18DVEzh7bx3SnoeNCA/dYo4Ts+ISAnru+/9zqIkmPaTBCSpFqeJsx226e+T2c\nEQW1Fm/RKUOM5EOD9ZyWKdF5C0MOaU9yoSktz7wBb17ds6jzWuFNj8Fqdg/BPCZ4\n5nVXhKNjhpaNh/BzF5FdbcWwyw9XHWGqCzlBcGmLR69B86iTqABWViAWlly6Dziw\n0OWqEb9XWkcyY4/Vdkn3gj+lavI/PnwbvvBy1lG+1FFOmtFw7fVIglb1vrxy/fHz\nD9fqxBNnPngaRLkmjY3Cl0zGf55UZsER9frcXEHnK2yJI5YzUOlXjFBdhZk3/hfd\nz5mmXmqBAgMBAAECggEAQ4WxbaN7yB4v47ZDydtS+USXWDoUMblGSpgyfn7FZW03\nxD7fu+rbkYdRZB61CuOj7Sm1RVfq3OrNkz5vP1f8C8lkDnGhm8NP4/sJhyESXAuu\nIU34CYA5PyhBlw1rZwi7PV/AtRvyZ5CelPTXf7VEJcKiXLNep0YNpLnyam1cZEX2\nQogCiWoC8v4Ovbc19JQzzm0so0myxuOqcXhMCmj5frGxRvPtjtIoIFTLzOpw4oPt\n264HyPCDaY/SjBGNN6gdDw0W5Ifi+XaC4FZ4LwTr0kJ4rosVHNnkVb/TXXXdrenR\n9gynA1rKa3riKZcNJkDWu8UzwpFYjTH/OZi8U+kBbQKBgQDkI9QbmnmJQivl6lyY\nzatBQjwS3+1Z5iR52X7XcgsPLBZr6eGQuge6nxLVNWCMBbqKAed7ySbJ5jPvFPMI\nCAIvgCWkGnjm52mkTZ2yl7Fs/Vgj4VZOtnXBS3HdzpGm27zz637P0xVBADpx6pVz\nO/VQmg/Vbjk8Q6aA+YDNrXBi/wKBgQDEtksF02DUfbZInozVDoHMSVL8JAwaLXN9\nNFSGXgag1qnUMq5uWdrxH8ae3JJbdw4zMUzEWr3lwUnoGnBpY4Mi4Rh1I8F7wnhM\npNBIimx20XDSJfgf5ijN0V9zj0SIUDwIJ4YtQdPziwliBDshtKMx+ygrTn6p0iuN\nFDyQMTiyfwKBgE79RLxF8NygR5i0W1kgpLHUn/4dAA4HTAvQTUWFG+Ul66FzegDl\nGDX6S8f8UjBI73xHCoHmdIKlLMgTpc3bD/6oTOATtlakOwSDRx2Fvg2xbeoGZB6e\nuAiz+XnFwtJV9Iczu1VzjUFTNekpQpOCZ/5/SQopvrFp7uVq/bi421e7AoGBALF2\nk7Apxk1tLCnPf9YmREr8S3VVP+XN40atEyQ1Z11qy8O4BU1gmvi1ZgajjxYdDh54\n93ydMHw6KGbQk2FAeWnaEKp9G2x/QPBEL/OBjeCTimjMAFEm3uDvZmFmerlPSRlC\nLvZdUM2CPXDDyGTcBe5tWwvWwMaL6OZZv1mGTlQZAoGBAIrLxTLYwzPROy/WCfbe\nlPA8xVqjwUYQwxYa86/1mP+Nf6TY0kNZ7J5cFjiPpsOX+m/jYqp5SBeecHXVqoL1\nEvVXaZZyVgIYP7aqlAwPZsa0e1SKBHF8bR9ffKmPLEoXU9J6/temVDAalrtjQAkT\nCeHQ3xcXk/VTlCw2GCnWJ4l2\n-----END PRIVATE KEY-----\n",
+  "client_email": "sk03459@gemini-ai-api-ancient.iam.gserviceaccount.com",
+  "client_id": "111151884946661261574",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sk03459%40gemini-ai-api-ancient.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
